@@ -26,7 +26,7 @@ substantive field.
 |:---:|:----:|-------|--------------|
 | 🟦 1 | Mon 22 Feb | **AI as experimental subjects** — *Homo silicus*, persona conditioning, prompt-based experimental design, behavioral calibration; re-running classic behavioral-economics paradigms on LLMs, and the validity questions this raises. | Persona-conditioned LLM in a social dilemma (structure vs. framing) |
 | 🟦 2 | Tue 23 Feb | **Measuring behavior and bias** — from decades of social-science bias measurement to LLM/VLM audits: embeddings, WEAT-style probes, masked-token & pseudo-log-likelihood metrics, generated-text measures, intersectional regression. | Bias-metric toolkit + a vision-language face-perception audit |
-| 🟦 3 | Wed 24 Feb | **AI agents and societies on a network** — memory, planning, reflection; generative agents; populating a *real* social network with LLM agents, seeding diffusion, and validating the simulated society against ground truth. Emergence, collective bias, convergence diagnostics. | **Electric Twin** — LLM ABM of microfinance diffusion over real Indian village networks, validated against who actually joined; + naming-game emergence |
+| 🟦 3 | Wed 24 Feb | **AI agents and societies on a network** — memory, planning, reflection; generative agents; populating a *real* social network with LLM agents, seeding diffusion, and validating the simulated society against ground truth. Emergence, collective bias, convergence diagnostics. | LLM agent-based model of microfinance diffusion over real Indian village networks (Banerjee–Chandrasekhar–Duflo–Jackson data), validated against who actually joined; + naming-game emergence |
 | 🟦 4 | Thu 25 Feb | **Cooperation, learning, and institution design** — reinforcement learning in social games (prisoner's dilemma, Werewolf, Diplomacy), RL as mechanism/institution designer, and social choice for AI alignment and preference aggregation. | Q-learning in a social game + preference-aggregation rules |
 | 🟦 5 | Fri 26 Feb | **Social impact, democracy, and your own study** — economic exposure of AI, political audits and bias in deployment, augmented democracy and deliberation, agentic misalignment; building reproducible pipelines. | Community-notes / political-audit + capstone project clinic |
 
@@ -71,7 +71,9 @@ courses: *Introduction to Python* and/or *Introduction to AI-assisted text analy
 
 - Hausladen, C. I., Knott, M., Camerer, C. F., & Perona, P. (2025). *Social Perception of Faces in a Vision-Language Model.* FAccT 2025, 639–659. [arXiv:2408.14435](https://arxiv.org/abs/2408.14435)
 - Hausladen, C. I., Schubert, M. H., & Engel, C. (2026). *Identifying Latent Intentions via Inverse Reinforcement Learning in Repeated Linear Public Good Games.* [arXiv:2601.08803](https://arxiv.org/abs/2601.08803)
-- Banerjee, A., Chandrasekhar, A. G., Duflo, E., & Jackson, M. O. (2013). *The Diffusion of Microfinance.* Science, 341(6144), 1236498.
+- Park, J. S., O'Brien, J. C., Cai, C. J., Morris, M. R., Liang, P., & Bernstein, M. S. (2023). *Generative Agents: Interactive Simulacra of Human Behavior.* UIST 2023. [arXiv:2304.03442](https://arxiv.org/abs/2304.03442)
+
+The Day-3 network-simulation lab uses data from Banerjee, Chandrasekhar, Duflo & Jackson (2013), *The Diffusion of Microfinance*, Science 341(6144), 1236498.
 
 A fuller, per-day reading list will be added here closer to the course.
 
